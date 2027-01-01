@@ -1,0 +1,5 @@
+pocketnode==0.1.1
+psutil>=6
+numpy>=2
+pywebview>=5.3; sys_platform == "darwin"
+segno>=1.6
